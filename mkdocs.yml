@@ -1,0 +1,63 @@
+site_name: Learn Python the Hard Way
+site_description: 华语圈最接地气的计算物理 Python 手把手入门教程 —— 复刻大师兄 LVASPTHW 风格
+site_author: pauli589
+repo_url: https://github.com/pauli589/Learn-Python-the-Hard-Way
+repo_name: Learn-Python-the-Hard-Way
+
+theme:
+  name: readthedocs
+  highlightjs: true
+  hljs_languages:
+    - bash
+    - python
+    - ini
+
+nav:
+  - 首页: index.md
+  - 序言: xuyan.md
+  - Chapter 1 入门准备:
+      - Ex1.1 为什么必须会: ch01/ex1-1.md
+      - Ex1.2 环境管理: ch01/ex1-2.md
+      - Ex1.3 第一个脚本: ch01/ex1-3.md
+      - Ex1.4 真实脚本地形图: ch01/ex1-4.md
+  - Chapter 2 变量与基本类型:
+      - Ex2.1 变量与赋值: ch02/ex2-1.md
+      - Ex2.2 int 与 float: ch02/ex2-2.md
+      - Ex2.3 类型转换与检查: ch02/ex2-3.md
+      - Ex2.4 布尔与 None: ch02/ex2-4.md
+  - Chapter 3 运算符与表达式:
+      - Ex3.1 算术运算: ch03/ex3-1.md
+      - Ex3.2 比较与逻辑: ch03/ex3-2.md
+      - Ex3.3 优先级与可读性: ch03/ex3-3.md
+  - Chapter 4 字符串:
+      - Ex4.1 索引与切片: ch04/ex4-1.md
+      - Ex4.2 常用方法: ch04/ex4-2.md
+      - Ex4.3 f-string: ch04/ex4-3.md
+      - Ex4.4 实战:解析一行数据: ch04/ex4-4.md
+  - Chapter 5 数据结构:
+      - Ex5.1 list 与 dict: ch05/ex5-1.md
+  - Chapter 6 控制流与函数:
+      - Ex6.1 控制流与函数: ch06/ex6-1.md
+  - Chapter 7 文件与绘图:
+      - Ex7.1 文件读写: ch07/ex7-1.md
+      - Ex7.2 numpy 快速入门: ch07/ex7-2.md
+      - Ex7.3 matplotlib: ch07/ex7-3.md
+      - Ex7.4 综合实战:读数据画图: ch07/ex7-4.md
+  - Chapter 8 收尾:
+      - Ex8.1 急诊室（入门版）: ch08/ex8-1.md
+      - Ex8.2 瞎扯: ch08/ex8-2.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+not_in_nav: |
+  _drafts/**
